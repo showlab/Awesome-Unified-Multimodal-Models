@@ -31,6 +31,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 ### Unified Multimodal Understanding and Generation
 
++ [Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models](https://arxiv.org/abs/2509.24365) (Sep. 2025, arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.24365)
+  [![Star](https://img.shields.io/github/stars/CURRENTF/Uni-X.svg?style=social&label=Star)](https://github.com/CURRENTF/Uni-X)
+
 + [Reconstruction Alignment Improves Unified Multimodal Models](https://arxiv.org/abs/2509.07295) (Sep. 2025, arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.07295)
   [![Star](https://img.shields.io/github/stars/HorizonWind2004/reconstruction-alignment.svg?style=social&label=Star)](https://github.com/HorizonWind2004/reconstruction-alignment)
