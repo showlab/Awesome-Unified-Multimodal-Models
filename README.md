@@ -31,6 +31,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 ### Unified Multimodal Understanding and Generation
 
++ [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) (Oct. 2026, arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.32177)
+  [![Star](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star)](https://github.com/neuroailab/psi-0.6)
+
 + [Reconstruction Alignment Improves Unified Multimodal Models](https://arxiv.org/abs/2509.07295) (Sep. 2025, arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.07295)
   [![Star](https://img.shields.io/github/stars/HorizonWind2004/reconstruction-alignment.svg?style=social&label=Star)](https://github.com/HorizonWind2004/reconstruction-alignment)
